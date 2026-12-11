@@ -3,14 +3,6 @@
   <channel id="SenalUrbana.ar">
     <display-name>Señal Urbana+</display-name>
   </channel>
-  <programme start="20261210000000 -0300" stop="20261210070000 -0300" channel="SenalUrbana.ar">
-    <title lang="es">Programación Musical / Continuidad</title>
-    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
-  </programme>
-  <programme start="20261210070000 -0300" stop="20261211000000 -0300" channel="SenalUrbana.ar">
-    <title lang="es">Campo Total</title>
-    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
-  </programme>
   <programme start="20261211000000 -0300" stop="20261211070000 -0300" channel="SenalUrbana.ar">
     <title lang="es">Programación Musical / Continuidad</title>
     <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
@@ -33,6 +25,18 @@
   </programme>
   <programme start="20261212090000 -0300" stop="20261213000000 -0300" channel="SenalUrbana.ar">
     <title lang="es">Lo tuyo es vicio</title>
+    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
+  </programme>
+  <programme start="20261213000000 -0300" stop="20261213070000 -0300" channel="SenalUrbana.ar">
+    <title lang="es">Programación Musical / Continuidad</title>
+    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
+  </programme>
+  <programme start="20261213070000 -0300" stop="20261213100000 -0300" channel="SenalUrbana.ar">
+    <title lang="es">Aqui folclore</title>
+    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
+  </programme>
+  <programme start="20261213100000 -0300" stop="20261214000000 -0300" channel="SenalUrbana.ar">
+    <title lang="es">Open Show</title>
     <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
   </programme>
 </tv>
