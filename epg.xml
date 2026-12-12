@@ -3,18 +3,6 @@
   <channel id="SenalUrbana.ar">
     <display-name>Señal Urbana+</display-name>
   </channel>
-  <programme start="20261211000000 -0300" stop="20261211070000 -0300" channel="SenalUrbana.ar">
-    <title lang="es">Programación Musical / Continuidad</title>
-    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
-  </programme>
-  <programme start="20261211070000 -0300" stop="20261211100000 -0300" channel="SenalUrbana.ar">
-    <title lang="es">Campo Total</title>
-    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
-  </programme>
-  <programme start="20261211100000 -0300" stop="20261212000000 -0300" channel="SenalUrbana.ar">
-    <title lang="es">Sesión ordinaria desde el HCD</title>
-    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
-  </programme>
   <programme start="20261212000000 -0300" stop="20261212080000 -0300" channel="SenalUrbana.ar">
     <title lang="es">Programación Musical / Continuidad</title>
     <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
@@ -37,6 +25,14 @@
   </programme>
   <programme start="20261213100000 -0300" stop="20261214000000 -0300" channel="SenalUrbana.ar">
     <title lang="es">Open Show</title>
+    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
+  </programme>
+  <programme start="20261214000000 -0300" stop="20261214070000 -0300" channel="SenalUrbana.ar">
+    <title lang="es">Programación Musical / Continuidad</title>
+    <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
+  </programme>
+  <programme start="20261214070000 -0300" stop="20261215000000 -0300" channel="SenalUrbana.ar">
+    <title lang="es">Campo Total</title>
     <desc lang="es">Transmisión en vivo desde Verónica y Punta Indio.</desc>
   </programme>
 </tv>
